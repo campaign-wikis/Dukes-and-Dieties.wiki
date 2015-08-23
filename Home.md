@@ -20,6 +20,7 @@ Lore
   * Arcane
   * Divine
   * Nature  
+  * Psionics
 
  * Pantheon
   * Apsalara, Lady of Thieves
