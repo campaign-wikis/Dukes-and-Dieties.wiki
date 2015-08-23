@@ -20,5 +20,6 @@ Welcome to the Dukes-and-Dieties wiki!
 * Barghast
 
 ##Beastiary
-* Umberclaw
 * Lampkin
+* Umberclaw
+
