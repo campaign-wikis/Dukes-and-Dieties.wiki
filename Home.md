@@ -2,7 +2,7 @@ Welcome to the Dukes-and-Dieties wiki!
 <table style="width:50%">
 <tbody>
 <tr>
-<th> <a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary">Bestiary</a>
+<th><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 140px;"></th>
 </th>
 </tr>
 <td>
