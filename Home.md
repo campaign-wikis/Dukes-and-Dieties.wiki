@@ -18,6 +18,7 @@ Lore
   * Arcane
   * Divine
   * Nature  
+
 Journal Entries  
 
 
