@@ -7,7 +7,7 @@ Welcome to the Dukes-and-Dieties wiki!
 <td>
 </td>
 <td>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#Nations-of-Eodor">Nations of Eodor </a>
+<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a>
 </td>
 </th>
 </tr>
