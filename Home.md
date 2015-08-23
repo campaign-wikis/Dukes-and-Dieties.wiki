@@ -37,9 +37,9 @@ Lore
   * T'riss, The Queen of Dreams, Enchantress
 
 Notable Heros
- * Adam Elvin
+ * [Adam Elvin](./Adam-Elvin)
  * [Grog Skullcrusher](./Grog-Skullcrusher)
- * [Keeper of the Forest](./Adam-Elvin)
+ * Keeper of the Forest
  * Vallen IronSong
  * Wim
 
