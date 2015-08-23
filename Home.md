@@ -17,6 +17,8 @@ Welcome to the Dukes-and-Dieties wiki!
 
 
 ##Uncivilized Races
-
+* Barghast
 
 ##Beastiary
+* Umberclaw
+* Lampkin
