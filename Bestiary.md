@@ -2,6 +2,7 @@ Welcome to the Dukes-and-Dieties wiki!
 
 
 ##Civilized Races
+![Civilized Races Side by Side](https://s-media-cache-ak0.pinimg.com/736x/1c/97/be/1c97beec4463c8de8df146cd55f62ae1.jpg)
 * [Dwarf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dwarf)
 * [Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Elf)
  * [Sun Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Sun-Elf)
