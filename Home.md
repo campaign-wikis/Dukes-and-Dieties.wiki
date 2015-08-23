@@ -15,7 +15,8 @@ Lands
 
 Lore  
  * Magic
-  * Divine
+  * Divine  
+
 Journal Entries  
 
 
