@@ -1,5 +1,26 @@
 Welcome to the Dukes-and-Dieties wiki!  
-
+<table style="width:50%">
+<tbody>
+<tr>
+<th> <a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary">Bestiary</a>
+</th>
+</tr>
+<td>
+<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races">Civilized Races</a>
+</td>
+  </tr>
+  <tr>
+<td>
+<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races">Lesser Civilized Races</a>
+</td>
+  </tr>
+  <tr>
+<td>
+<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races">Uncivilized Races</a>
+  </tr>
+</td>
+</tbody>
+</table>
 [Bestiary](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary)  
  * [Civilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races)
  * [Lesser Civilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races)
