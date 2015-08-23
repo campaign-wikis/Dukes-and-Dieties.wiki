@@ -20,6 +20,6 @@ Welcome to the Dukes-and-Dieties wiki!
 ##Uncivilized Races
 * [Barghast](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Barghast)
 
-##Beastiary
+##Less Bestiary
 * [Lampeqin](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Lampeqin)
 * [Umberclaw](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Umberclaw)
