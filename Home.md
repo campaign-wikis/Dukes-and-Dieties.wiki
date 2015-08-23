@@ -15,8 +15,9 @@ Lands
 
 Lore  
  * Magic
-  * Divine  
-
+  * Arcane
+  * Divine
+  * Nature  
 Journal Entries  
 
 
