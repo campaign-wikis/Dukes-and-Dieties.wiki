@@ -1,7 +1,7 @@
 Welcome to the Dukes-and-Dieties wiki!  
 [Bestiary](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary)  
  * Civilized Races
- * Lesser Civilized Races
+ * [Lesser Civilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races)
  * Uncivilized Races
  * Bestiary  
 
