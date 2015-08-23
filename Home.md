@@ -1,9 +1,9 @@
 Welcome to the Dukes-and-Dieties wiki!  
 [Bestiary](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary)  
- * Civilized Races
+ * [Civilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races)
  * [Lesser Civilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races)
- * Uncivilized Races
- * Bestiary  
+ * [Uncivilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races)
+ * [Bestiary]https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#beastiary  
 
 Lands  
  * Carsley
