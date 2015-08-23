@@ -2,7 +2,7 @@ Welcome to the Dukes-and-Dieties wiki!
 
 
 ##Civilized Races
-![Civilized Races Side by Side](https://s-media-cache-ak0.pinimg.com/736x/1c/97/be/1c97beec4463c8de8df146cd55f62ae1.jpg)
+<img src="https://s-media-cache-ak0.pinimg.com/736x/1c/97/be/1c97beec4463c8de8df146cd55f62ae1.jpg" height="300">
 * [Dwarf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dwarf)
 * [Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Elf)
  * [Sun Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Sun-Elf)
@@ -19,7 +19,7 @@ Welcome to the Dukes-and-Dieties wiki!
 * [Minotaur](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Minotaur)
 
 ##Uncivilized Races
-<img src="http://2.bp.blogspot.com/-webAquBNXAM/VQqP9Z27btI/AAAAAAAAG7s/dVKxFoH9-go/s1600/Dreamy-Fantasy-Horse-Warrior-Artwork-Wallpaper.jpg" width="300x300">
+<img src="https://ijwhitworthays.files.wordpress.com/2012/03/hero-charr.jpg" height="250">
 * [Barghast](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Barghast)
 
 ##Lesser Bestiary
