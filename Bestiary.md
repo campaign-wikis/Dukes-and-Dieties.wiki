@@ -21,5 +21,5 @@ Welcome to the Dukes-and-Dieties wiki!
 * [Barghast](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Barghast)
 
 ##Beastiary
-* Lampeqin
-* Umberclaw
+* [Lampeqin](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Lampeqin)
+* [Umberclaw](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Umberclaw)
