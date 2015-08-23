@@ -21,6 +21,15 @@ Lore
   * Divine
   * Nature  
 
+Notable Heros
+ * Adam Elvin
+ * Grog Skullcrusher
+ * Keeper of the Forest
+ * Vallen IronSong
+ * Wim
+
+
+
 Journal Entries  
 
 
