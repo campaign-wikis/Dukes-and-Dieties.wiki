@@ -12,3 +12,11 @@ Disadvantages: Curious (12) [-5]; Pacifism (Self Defense Only) [-15]
 *Gnomish Engineer: Like Gifted Artist except drop Photography and add Carpentry, Engineer, Masonry, and Smith  
 
 Find a gnome’s height and weight using the line appropriate to ST on the Build Table (p. B18), but multiply height by 2/3 and reduce their weight by 25 lbs. A gnome has SM -1, regardless of height. Tiny Tools applies to his kit, but he’s big enough to wield human weapons at -1 to skill 
+
+**Tiny Tools**  
+**Armor and Clothing:** Multiply weight after any other adjustment by ½ for SM -1 and 1/5 for SM -2. Apply SM as a DR penalty; Minimum DR is 0. Cost doesn't change, any savings from materials are spent on the delicate craftsmanship.  
+
+**Weapons and Tools:** Multiply (longest) Reach by 2/3 for SM-1 and ½ for SM-2. Multiply Weight by 2/3 for SM-1 and 1/3 for SM-2. Multiply required ST by ¾ for SM-1 and ½ for SM-2.
+For SM-1 multiply (longest) Reach by 2/3, Weight by 2/3, and Required ST by ¾, and reduce damage by 1. For SM-2 multiply (longest) Reach by ½, Weight by 1/3, and Required ST by ½, and reduce damage by 2. 
+ 
+Multiply cost by same number used by weight.
