@@ -16,7 +16,7 @@ Welcome to the Dukes-and-Dieties wiki!
 * Reptilian
 
 
-##Uncivlized Races
+##Uncivilized Races
 
 
 ##Beastiary
