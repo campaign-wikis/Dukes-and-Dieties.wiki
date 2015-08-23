@@ -11,10 +11,11 @@ Welcome to the Dukes-and-Dieties wiki!
 * Half-Elf
 * Halfling
 * Human
-* Minotaur
 * Orc
 * Reptilian
 
+##"Civilized" Races
+* Minotaur
 
 ##Uncivilized Races
 * Barghast
