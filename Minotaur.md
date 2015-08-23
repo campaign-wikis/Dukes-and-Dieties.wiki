@@ -1,4 +1,7 @@
+
+
 ![Minotaur](http://img15.deviantart.net/55a1/i/2011/361/c/3/minotaur_by_fcanales-d4kd5tz.jpg)
+
 ##Description
 Minotaurs resemble hulking humans with shaggy, horned bull’s heads. This includes the females. Minotaurs are mostly honest farmhands, not monsters; their only major social barrier is their looks. However, they are dim-witted, ill-tempered berserkers, and if some hick accuses a minotaur of eating people, things can get out of hand. Minotaurs stand 3” taller than humans of similar ST, and have the weight appropriate for their height. The horns make them seem even larger, and prevent them from using all but custom-made helmets. Beefy hornless folk can wear minotaur headgear.
 
