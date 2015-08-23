@@ -21,6 +21,6 @@ Welcome to the Dukes-and-Dieties wiki!
 * Barghast
 
 ##Beastiary
-* Lampkin
+* Lampeqin
 * Umberclaw
 
