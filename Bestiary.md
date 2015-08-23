@@ -18,7 +18,7 @@ Welcome to the Dukes-and-Dieties wiki!
 * [Minotaur](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Minotaur)
 
 ##Uncivilized Races
-* Barghast
+* [Barghast](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Barghast)
 
 ##Beastiary
 * Lampeqin
