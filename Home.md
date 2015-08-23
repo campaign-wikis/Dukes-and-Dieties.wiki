@@ -21,7 +21,7 @@ Welcome to the Dukes-and-Dieties wiki!
 </tr>
 <tr>
 <td>
-<a https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#less-bestiary">Lesser Bestiary</a>
+<a https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-bestiary">Lesser Bestiary</a>
 </td>
 </tr>
 </tbody>
