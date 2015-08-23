@@ -2,8 +2,6 @@
 Dwarves are a race of miners, metalworkers, and craftsmen. They live underground, which is their workplace and protection from enemies. Dwarves are small but strong and enduring. All male dwarves are bearded. They love gold and jewels, and will happily work all day to mine precious things and build with them. Anything they make will be useful. Their preferred weapons are martial versions of tools: the hammer, the pick, and the axe.  
 
 Dwarves might be only 2/3 as tall as humans, but they are much longerlived. Dwarves often live in underground halls, and their eyes are adapted to dim light. Many dwarves have Miserliness, but this is not a racial trait. 
- 
-When finding a dwarf’s height and weight, use the line appropriate to ST on the Build Table (p. B18), but multiply height by 2/3 and shift weight a column to the right (a Very Fat dwarf has maximum weight!). A dwarf’s girth offsets his height enough that he’s still SM 0. However, dwarves can’t wear armor fitted for humans (and vice versa)
 
 ##Game Traits
 **Attribute Modifiers:** HT+1 [10]  
@@ -12,3 +10,5 @@ When finding a dwarf’s height and weight, use the line appropriate to ST on th
 **Disadvantages:** Greed (15) [-7]  
 **Features:** Armor isn't interchangeable with human armor.  
 **\*Dwarven Talent:** Armoury, Masonry, Professional Skill (Miner), Smith.  
+
+When finding a dwarf’s height and weight, use the line appropriate to ST on the Build Table (p. B18), but multiply height by 2/3 and shift weight a column to the right (a Very Fat dwarf has maximum weight!). A dwarf’s girth offsets his height enough that he’s still SM 0. However, dwarves can’t wear armor fitted for humans (and vice versa)  
