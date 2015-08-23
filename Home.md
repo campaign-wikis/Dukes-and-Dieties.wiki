@@ -5,7 +5,7 @@ Welcome to the Dukes-and-Dieties wiki!
  * [Uncivilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races)
  * [Bestiary](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#beastiary)  
 
-Lands  
+Nations of Eodor  
  * Carsley
  * Dewmire
  * King's Hold
