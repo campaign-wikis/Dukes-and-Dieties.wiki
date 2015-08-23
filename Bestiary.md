@@ -23,5 +23,6 @@ Welcome to the Dukes-and-Dieties wiki!
 * [Barghast](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Barghast)
 
 ##Lesser Bestiary
+<img src="http://www.hp-lexicon.org/images/page/signboards/bestiary-sh.gif" height="100">
 * [Lampeqin](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Lampeqin)
 * [Umberclaw](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Umberclaw)
