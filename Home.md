@@ -1,5 +1,18 @@
 Welcome to the Dukes-and-Dieties wiki!  
 
+<table style="width:100%">
+	<tbody>
+		<tr>
+			<th>Name</th>
+			<th colspan="2">Telephone</th>
+		</tr>
+		<tr>
+			<td>Bill Gates</td>
+			<td>555 77 854</td>
+			<td>555 77 855</td>
+		</tr>
+	</tbody>
+</table>
 
 [Bestiary](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary)  
  * [Civilized Races](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races)
@@ -46,5 +59,4 @@ Notable Heros
 
 
 Journal Entries  
-
 
