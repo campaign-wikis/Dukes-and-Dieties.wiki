@@ -15,7 +15,7 @@ Welcome to the Dukes-and-Dieties wiki!
 * Reptilian
 
 ##Lesser Civilized Races
-* Minotaur
+* [Minotaur](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Minotaur)
 
 ##Uncivilized Races
 * Barghast
