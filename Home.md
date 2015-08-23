@@ -39,7 +39,7 @@ Lore
 Notable Heros
  * Adam Elvin
  * [Grog Skullcrusher](./Grog-Skullcrusher)
- * Keeper of the Forest
+ * [Keeper of the Forest](./Adam-Elvin)
  * Vallen IronSong
  * Wim
 
