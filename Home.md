@@ -2,7 +2,7 @@ Welcome to the Dukes-and-Dieties wiki!
 
 
 ##Civilized Races
-* Dwarf
+* [Dwarf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dwarf)
 * Elf
  * Sun Elf
  * Shadow Elf
