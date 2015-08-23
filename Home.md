@@ -20,6 +20,7 @@ Lore
   * Arcane
   * Divine
   * Nature  
+
  * Pantheon
   * Apsalara, Lady of Thieves
   * Burn, Lady of the Earth, The Sleeping Goddess
