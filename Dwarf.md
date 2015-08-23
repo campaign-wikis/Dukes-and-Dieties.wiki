@@ -6,7 +6,7 @@ When finding a dwarf’s height and weight, use the line appropriate to ST on th
 ##Game Traits
 **Attribute Modifiers:** HT+1 [10]  
 **Secondary Characteristic Modifiers:** FP +1 [3]; Basic Move -1 [-5]  
-**Advantages:** Alcohol Tolerance [1]; Damage Resistance 1 (Tough Skin, -40%) [3]; *Dwarven Talent +1 [5]; Extended Lifespan 1 [2]; Lifting ST +2 [6]; Night Vision 5 [5]  
+**Advantages:** Alcohol Tolerance [1]; Damage Resistance 1 (Tough Skin, -40%) [3]; *Dwarven Talent +1 [5]; Extended Lifespan 1 [2]; Lifting ST +2 [6]; Night Vision 5 [5]   
 **Disadvantages:** Greed (15) [-7]  
 **Features:** Armor isn't interchangeable with human armor.  
 ** *Dwarven Talent:** Armoury, Masonry, Professional Skill (Miner), Smith.  
