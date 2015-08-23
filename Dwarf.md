@@ -4,6 +4,7 @@ Dwarves are a race of miners, metalworkers, and craftsmen. They live underground
 Dwarves might be only 2/3 as tall as humans, but they are much longerlived. Dwarves often live in underground halls, and their eyes are adapted to dim light. Many dwarves have Miserliness, but this is not a racial trait. 
 
 ##Game Traits
+23 Points
 **Attribute Modifiers:** HT+1 [10]  
 **Secondary Characteristic Modifiers:** FP +1 [3]; Basic Move -1 [-5]  
 **Advantages:** Alcohol Tolerance [1]; Damage Resistance 1 (Tough Skin, -40%) [3]; \*Dwarven Talent +1 [5]; Extended Lifespan 1 [2]; Lifting ST +2 [6]; Night Vision 5 [5]  
