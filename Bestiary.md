@@ -7,12 +7,12 @@ Welcome to the Dukes-and-Dieties wiki!
  * [Sun Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Sun-Elf)
  * [Shadow Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Shadow-Elf)
  * [Dark Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dark-Elf)
-* Gnome
-* Half-Elf
-* Halfling
-* Human
-* Orc
-* Reptilian
+* [Gnome](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Gnome)
+* [Half-Elf](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Half-Elf)
+* [Halfling](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Halfling)
+* [Human](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Human)
+* [Orc](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Orc)
+* [Reptilian](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Reptilian)
 
 ##Lesser Civilized Races
 * [Minotaur](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Minotaur)
