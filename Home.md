@@ -1,3 +1,7 @@
+body {
+    background-image: url("paper.gif");
+    background-color: #cccccc;
+}
 Welcome to the Dukes-and-Dieties wiki!  
 <table style="width:50%">
 <tbody>
