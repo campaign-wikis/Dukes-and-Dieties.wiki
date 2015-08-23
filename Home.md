@@ -14,7 +14,7 @@ Welcome to the Dukes-and-Dieties wiki!
 * Orc
 * Reptilian
 
-##"Civilized" Races
+##Lesser Civilized Races
 * Minotaur
 
 ##Uncivilized Races
