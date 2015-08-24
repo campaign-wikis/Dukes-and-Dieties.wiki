@@ -1,34 +1,26 @@
 Welcome to the Dukes-and-Dieties wiki!  
 <table style="width:50%">
 <tbody>
+
 <tr>
-<th>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary"><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 140px;"></a></th>
-<td>
-</td>
-<td>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a>
-</td>
-</th>
+<th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary"><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 140px;"></a></th></th>
+<th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a></th>
 </tr>
-<td>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races">Civilized Races</a>
-</td>
-</tr>
+
 <tr>
-<td>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races">Lesser Civilized Races</a>
-</td>
+<td><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races">Civilized Races</a></td>
 </tr>
+
 <tr>
-<td>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races">Uncivilized Races</a>
-</td>
+<td><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races">Lesser Civilized Races</a></td>
 </tr>
+
 <tr>
-<td>
-<a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-bestiary">Lesser Bestiary</a>
-</td>
+<td><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races">Uncivilized Races</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-bestiary">Lesser Bestiary</a></td>
 </tr>
 
 </tbody>
