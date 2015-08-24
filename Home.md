@@ -3,38 +3,32 @@ Welcome to the Dukes-and-Dieties wiki!
 <tbody>
 <tr>
 <th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary"><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 100px;"></a></th></th>
-<th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a></th>
+<td colspan="2" align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a></td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races">Civilized Races</a></td>
 <td align="center">Carsley</td>
+<td align="center">Hawford</td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races">Lesser Civilized Races</a></td>
 <td align="center">Dewmire</td>
+<td align="center">Getterlen</td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races">Uncivilized Races</a></td>
 <td align="center">King's Hold</td>
+<td align="center">Corlach</td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-bestiary">Lesser Bestiary</a></td>
-<td align="center">Hawford</td>
+
 </tr>
 
-<tr>
-<td align="center"></td>
-<td align="center">Getterlen</td>
-</tr>
-
-<tr>
-<td align="center"></td>
-<td align="center">Corlach</td>
-</tr>
 </tbody>
 </table>
 
