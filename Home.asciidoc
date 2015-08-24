@@ -4,7 +4,7 @@ Welcome to the Dukes-and-Dieties wiki!
 <tbody>
 <tr>
 <th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary"><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 100px;"></a></th></th>
-<td rowspan="5"  bgcolor="#000000"></td>
+<td rowspan="5"></td>
 <td colspan="2" align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a></td>
 </tr>
 
