@@ -1,1 +1,1 @@
-On the south eastern side of the land of Eodor Corlach is know for its mineral and stone exports. Over 90% of Corlach are steep mountains, and many villages are only accessible via long underground tunnels that can take days or weeks to traverse.
+On the south eastern side of the land of Eodor Corlach is know for its mineral and stone exports. Over 90% of Corlach is steep mountains, and many villages are only accessible via long underground tunnels that can take days or weeks to traverse.
