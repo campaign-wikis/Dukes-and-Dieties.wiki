@@ -37,8 +37,8 @@ Welcome to the Dukes-and-Dieties wiki!
 ||Lore||
 | :--: |:--:| :--:|
 || **Magic**||
-|Arcane |Divine| Nature|
-|| Psionics||
+|[Arcane](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Arcane) |[Divine](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Divine)| [Nature](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nature)|
+|| [Psionics](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Psionics)||
 
 
 | |Pantheon| |
