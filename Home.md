@@ -34,19 +34,20 @@ Welcome to the Dukes-and-Dieties wiki!
 </table>
 
 
-|               |Lore             |       |
-| :------------: |:---------------:| :-----:|
-|               | **Magic**|       |
-| Arcane     | Divine|   Nature|
-|  | Psionics       |     |
+||Lore||
+| :--: |:--:| :--:|
+|| **Magic**||
+|Arcane |Divine| Nature|
+|| Psionics||
 
 
-|               |Pantheon|       |
-| :------------: |:---------------:| :-----:|
+| |Pantheon| |
+| :--: |:--:| :--:|
 |Apsalara| Burn|D'rek|
 |Gedderone|Hood|Kaminsod|
 |Mael|Mother Dark|Osserc|
 |Togg & Fanderay|Treach|T'riss|
+
  * Pantheon
   * Apsalara, Lady of Thieves
   * Burn, Lady of the Earth, The Sleeping Goddess
