@@ -9,20 +9,20 @@ Welcome to the Dukes-and-Dieties wiki!
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races">Civilized Races</a></td>
-<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Carsley">Carsley</td>
+<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Carsley">Carsley</a></td>
 <td align="center">Hawford</td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races">Lesser Civilized Races</a></td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dewmire">Dewmire</td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Getterlen">Getterlen</td>
+<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dewmire">Dewmire</a></</td>
+<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Getterlen">Getterlen</a></</td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races">Uncivilized Races</a></td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/King's-Hold">King's Hold</td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Corlach">Corlach</td>
+<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/King's-Hold">King's Hold</a></</td>
+<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Corlach">Corlach</a></</td>
 </tr>
 
 <tr>
