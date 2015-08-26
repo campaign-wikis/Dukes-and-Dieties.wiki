@@ -3,26 +3,26 @@ Welcome to the Dukes-and-Dieties wiki!
 <table style="width:50%">
 <tbody>
 <tr>
-<th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary"><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 100px;"></a></th></th>
-<td colspan="2" align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor </a></td>
+<th><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary"><img alt="Besitiary" src="http://i.imgur.com/J4LoSsH.jpg" height = 100px;"></a></th>
+<td colspan="2" align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nations-of-Eodor">Nations of Eodor</a></td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#civilized-races">Civilized Races</a></td>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Carsley">Carsley</a></td>
-<td align="center">Hawford</td>
+<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Hawford">Hawford</a></td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#lesser-civilized-races">Lesser Civilized Races</a></td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dewmire">Dewmire</a></</td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Getterlen">Getterlen</a></</td>
+<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Dewmire">Dewmire</a></</td>
+<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Getterlen">Getterlen</a></</td>
 </tr>
 
 <tr>
 <td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Bestiary#uncivilized-races">Uncivilized Races</a></td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/King's-Hold">King's Hold</a></</td>
-<td align="center">"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Corlach">Corlach</a></</td>
+<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/King's-Hold">King's Hold</a></</td>
+<td align="center"><a href="https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Corlach">Corlach</a></</td>
 </tr>
 
 <tr>
