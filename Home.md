@@ -33,6 +33,19 @@ Welcome to the Dukes-and-Dieties wiki!
 </tbody>
 </table>
 
+
+<table style="width:100%">
+<tbody>
+<tr>
+<th  align="center" colspan="2">Lore</th>
+<td></td>
+</tr>
+
+<tr>
+<td></td><td></td><td></td>
+</tr>
+</tbody>
+</table>
 Lore  
  * Magic
   * Arcane
