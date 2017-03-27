@@ -34,11 +34,11 @@ Welcome to the Dukes-and-Dieties wiki!
 </table>
 
 
-||[Lore](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Lore)||
+| |[Lore](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Lore)| |
 | :--: |:--:| :--:|
-|| [**Magic**](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Magic)||
-|[Arcane](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Arcane) |[Divine](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Divine)| [Nature](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nature)|
-|| [Psionics](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Psionics)||
+| | [**Magic**](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Magic)| |
+| [Arcane](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Arcane) |[Divine](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Divine)| [Nature](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Nature)|
+| | [Psionics](https://github.com/campaign-wikis/Dukes-and-Dieties/wiki/Psionics)| |
 
 
 | |Pantheon| |
